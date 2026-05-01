@@ -1,0 +1,28 @@
+.container {
+width: 1100px;
+margin: 0px auto;
+}
+
+#myModal{
+border:5px solid red;
+width: 600px;
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+}
+
+#myModal .modal.top, #myModal.modal-button{
+width: 100%;
+position: relative;
+}
+#myModal.modal-top #closeBtn{
+position: absolute;
+top: 0px;
+right: 0px;
+background: transparent;
+border: 0px;
+padding: 4px 8px;
+color: #333;
+cursor: pointer;
+}
